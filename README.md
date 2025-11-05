@@ -92,7 +92,7 @@ Start the project in any way:
 
 - **Option 2: Run using FastAPIs development server**
   ```bash
-  fastapi dev main.py
+  fastapi dev main.py --host localhost
   ```
 
 ---

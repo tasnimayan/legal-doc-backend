@@ -8,6 +8,22 @@ Follow these steps to set up and run the FastAPI project.
 
 ---
 
+# Run With Docker
+
+You need to have docker installed in your local machine. Otherwise follow other Step running the app.
+
+**Make sure you docker is running.**
+
+### 1. Build the image
+
+docker build -t legal-doc .
+
+### 2. Run the container
+
+docker run -p 8000:8000 legal-doc
+
+# Run Without Docker
+
 ### 1. Create and Activate a Virtual Environment
 
 **Create a virtual environment:**
